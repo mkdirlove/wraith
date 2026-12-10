@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#232937"/>
+      <stop offset="1" stop-color="#06070b"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ffb240"/>
+    </radialGradient>
+  </defs>
+
+  <!-- tile -->
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#bg)" stroke="#ff3e46" stroke-width="6"/>
+
+  <!-- hexagon frame with corner studs -->
+  <polygon points="256,80 408.4,168 408.4,344 256,432 103.6,344 103.6,168"
+           fill="none" stroke="#ff3e46" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#ff3e46">
+    <circle cx="256" cy="80" r="5"/><circle cx="408.4" cy="168" r="5"/>
+    <circle cx="408.4" cy="344" r="5"/><circle cx="256" cy="432" r="5"/>
+    <circle cx="103.6" cy="344" r="5"/><circle cx="103.6" cy="168" r="5"/>
+  </g>
+
+  <!-- pentagon outline and spokes -->
+  <polygon points="256,140 366.3,220.2 324.2,349.9 187.8,349.9 145.7,220.2"
+           fill="none" stroke="#3c4860" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#7fa3d6" stroke-width="4">
+    <line x1="256" y1="256" x2="256" y2="140"/>
+    <line x1="256" y1="256" x2="366.3" y2="220.2"/>
+    <line x1="256" y1="256" x2="187.8" y2="349.9"/>
+    <line x1="256" y1="256" x2="324.2" y2="349.9"/>
+    <line x1="256" y1="256" x2="145.7" y2="220.2"/>
+  </g>
+
+  <!-- host nodes -->
+  <g fill="#7fa3d6">
+    <circle cx="256" cy="140" r="15"/><circle cx="366.3" cy="220.2" r="15"/>
+    <circle cx="187.8" cy="349.9" r="15"/><circle cx="145.7" cy="220.2" r="15"/>
+  </g>
+  <g fill="#06070b">
+    <circle cx="256" cy="140" r="6"/><circle cx="366.3" cy="220.2" r="6"/>
+    <circle cx="187.8" cy="349.9" r="6"/><circle cx="145.7" cy="220.2" r="6"/>
+  </g>
+
+  <!-- gateway core -->
+  <circle cx="256" cy="256" r="32" fill="url(#gold)" stroke="#fff0c8" stroke-width="2"/>
+  <circle cx="256" cy="256" r="14" fill="#06070b"/>
+
+  <!-- target: lock-on rings and red node -->
+  <circle cx="324.2" cy="349.9" r="46" fill="none" stroke="#ff3e46" stroke-opacity="0.35" stroke-width="3"/>
+  <circle cx="324.2" cy="349.9" r="62" fill="none" stroke="#ff3e46" stroke-opacity="0.5" stroke-width="3"/>
+  <circle cx="324.2" cy="349.9" r="70" fill="none" stroke="#ff3e46" stroke-width="4" stroke-dasharray="11 9"/>
+  <circle cx="324.2" cy="349.9" r="22" fill="#ff3e46"/>
+  <circle cx="324.2" cy="349.9" r="7" fill="#fff0f0"/>
+</svg>

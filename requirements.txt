@@ -1,0 +1,5 @@
+# Wraith (GUI) and the scan/spoof modules it uses.
+# netifaces was removed: nothing imports it, and it needs a C compiler to install.
+PySide6>=6.6
+scapy>=2.5
+python-nmap>=0.7
