@@ -18,6 +18,12 @@ Wraith gives the command-line tool KickThemOut a graphical front end. You point 
 
 It runs as a Qt desktop app with a dark or light theme, and needs root for scanning and spoofing.
 
+## Demo
+
+![Wraith demo](assets/wraith-demo.gif)
+
+*Recorded on a simulated network with example devices. No packets were sent.*
+
 ## Features
 
 - **Network map:** devices are drawn around the gateway, with your machine shown as a laptop and the gateway as a router. Selected devices get a red ring, and attacked devices a pulsing one.
