@@ -116,7 +116,3 @@ wraith/
 - Spoofing works only on the subnet Wraith is attached to.
 - Port scans cover the top 100 ports and light version detection, not a full audit.
 - Tested on Linux only.
-
-## Credits
-
-`scan.py` and `spoof.py` come from [KickThemOut](https://github.com/k4m4/kickthemout) by Nikolaos Kamarinakis and David Schütz, released under the MIT license. See `LICENSE`.
